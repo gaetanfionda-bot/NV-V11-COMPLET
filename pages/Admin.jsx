@@ -1,0 +1,1 @@
+export default function Admin(){return(<section className="admin"><h1>ADMIN PRODUITS</h1><p>Gestion simple V1.</p></section>);}

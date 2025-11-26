@@ -1,0 +1,1 @@
+export default [{name:"LUNETTES LD007",ref:"LD007",price:19.9},{name:"LUNETTES LD008",ref:"LD008",price:19.9}];

@@ -1,0 +1,1 @@
+export default function Footer(){return(<footer className="nv-footer"><p>NIGHT VISION © {new Date().getFullYear()}</p></footer>);}
